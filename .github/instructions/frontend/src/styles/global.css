@@ -1,0 +1,116 @@
+@import url('./theme.css');
+
+* { box-sizing: border-box; }
+html { scroll-behavior: auto; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background:
+    radial-gradient(circle at top left, rgba(239, 121, 166, 0.10), transparent 30%),
+    linear-gradient(180deg, #f7f2ed 0%, #f4eee8 44%, #efe7e2 100%);
+  color: var(--text);
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; border: 0; background: none; }
+::selection { background: rgba(239,121,166,.24); }
+
+.container {
+  width: min(100% - 24px, var(--container));
+  margin: 0 auto;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.section {
+  padding: 76px 0;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3vw, 3.6rem);
+  font-weight: 500;
+  margin: 0 0 10px;
+  letter-spacing: -0.03em;
+}
+
+.section-subtitle {
+  margin: 0;
+  color: var(--muted);
+  max-width: 58ch;
+  line-height: 1.7;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(14px);
+}
+
+.grid {
+  display: grid;
+  gap: 18px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 999px;
+  padding: 14px 20px;
+  transition: transform .2s ease, background .2s ease, color .2s ease, border-color .2s ease;
+  border: 1px solid transparent;
+}
+
+.btn:hover { transform: translateY(-1px); }
+.btn-primary {
+  background: #111114;
+  color: #fff;
+}
+.btn-soft {
+  background: rgba(239, 121, 166, 0.12);
+  color: #111114;
+  border-color: rgba(239, 121, 166, 0.22);
+}
+.btn-outline {
+  background: transparent;
+  border-color: rgba(17,17,20,0.12);
+}
+
+.input {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(17,17,20,0.12);
+  padding: 14px 16px;
+  background: rgba(255,255,255,0.75);
+  outline: none;
+}
+
+.input:focus, .textarea:focus {
+  border-color: rgba(239,121,166,0.55);
+  box-shadow: 0 0 0 4px rgba(239,121,166,0.12);
+}
+
+.textarea {
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+  border-radius: 16px;
+  border: 1px solid rgba(17,17,20,0.12);
+  padding: 14px 16px;
+  background: rgba(255,255,255,0.75);
+  outline: none;
+}
+
+.small-muted { color: var(--muted); font-size: .95rem; line-height: 1.6; }
+
+@media (max-width: 720px) {
+  .section { padding: 58px 0; }
+}

@@ -1,0 +1,148 @@
+export const categories = [
+  { slug: 'women', name: 'Women' },
+  { slug: 'men', name: 'Men' },
+  { slug: 'accessories', name: 'Accessories' },
+  { slug: 'footwear', name: 'Footwear' },
+  { slug: 'pre-orders', name: 'Pre-orders' },
+  { slug: 'styling', name: 'Styling / Closet Glow-ups' }
+];
+
+export const products = [
+  {
+    id: 'p1',
+    name: 'Silk-Touch Wrap Vest',
+    slug: 'silk-touch-wrap-vest',
+    category: 'women',
+    price: 950,
+    shortDescription: 'A polished layered piece with an elegant silhouette.',
+    description: 'Soft structure, clean drape, and a refined fit designed for editorial daywear and elevated evenings.',
+    featured: true,
+    newArrival: true,
+    bestSeller: false,
+    preorder: false,
+    images: ['/placeholders/placeholder-1.svg', '/placeholders/placeholder-2.svg'],
+    color: 'Pearl / Pink',
+    sizes: ['S', 'M', 'L']
+  },
+  {
+    id: 'p2',
+    name: 'Luxe Curve Shoulder Bag',
+    slug: 'luxe-curve-shoulder-bag',
+    category: 'accessories',
+    price: 1200,
+    shortDescription: 'Structured tote with a softly sculpted body.',
+    description: 'A versatile carryall for work, travel, and polished everyday dressing. Built to feel premium without shouting.',
+    featured: true,
+    newArrival: false,
+    bestSeller: true,
+    preorder: false,
+    images: ['/placeholders/placeholder-2.svg', '/placeholders/placeholder-3.svg'],
+    color: 'Caramel / Ivory',
+    sizes: ['One Size']
+  },
+  {
+    id: 'p3',
+    name: 'Minimal Cat-Eye Frames',
+    slug: 'minimal-cat-eye-frames',
+    category: 'accessories',
+    price: 480,
+    shortDescription: 'Sharp, lightweight sunglasses with clean energy.',
+    description: 'A bold-yet-minimal frame shape that finishes a look without overwhelming it.',
+    featured: false,
+    newArrival: true,
+    bestSeller: true,
+    preorder: false,
+    images: ['/placeholders/placeholder-3.svg', '/placeholders/placeholder-4.svg'],
+    color: 'Black / Smoke',
+    sizes: ['One Size']
+  },
+  {
+    id: 'p4',
+    name: 'Street-Luxe Sneaker',
+    slug: 'street-luxe-sneaker',
+    category: 'footwear',
+    price: 1450,
+    shortDescription: 'Classic profile with a fashion-first finish.',
+    description: 'Designed for movement and everyday wear with a clean streetwear feel.',
+    featured: false,
+    newArrival: true,
+    bestSeller: false,
+    preorder: true,
+    images: ['/placeholders/placeholder-4.svg', '/placeholders/placeholder-1.svg'],
+    color: 'Black / White',
+    sizes: ['39', '40', '41', '42', '43', '44']
+  },
+  {
+    id: 'p5',
+    name: 'Pointed Heeled Mule',
+    slug: 'pointed-heeled-mule',
+    category: 'footwear',
+    price: 1100,
+    shortDescription: 'Elegant heel with a clean and elongated profile.',
+    description: 'Made for occasion dressing, formal looks, and refined evening styling.',
+    featured: true,
+    newArrival: false,
+    bestSeller: true,
+    preorder: false,
+    images: ['/placeholders/placeholder-1.svg', '/placeholders/placeholder-2.svg'],
+    color: 'Black / Satin',
+    sizes: ['38', '39', '40', '41']
+  },
+  {
+    id: 'p6',
+    name: 'Heritage Football Jersey',
+    slug: 'heritage-football-jersey',
+    category: 'men',
+    price: 780,
+    shortDescription: 'Sport-inspired styling with a premium casual finish.',
+    description: 'A modern jersey silhouette that pairs easily with denim, shorts, or tailored casual looks.',
+    featured: false,
+    newArrival: true,
+    bestSeller: false,
+    preorder: false,
+    images: ['/placeholders/placeholder-2.svg', '/placeholders/placeholder-3.svg'],
+    color: 'Gold / Green',
+    sizes: ['M', 'L', 'XL']
+  },
+  {
+    id: 'p7',
+    name: 'Open-Back Evening Dress',
+    slug: 'open-back-evening-dress',
+    category: 'women',
+    price: 1600,
+    shortDescription: 'A dramatic dress for standout moments.',
+    description: 'Fluid lines, elegant exposure, and a premium finish tailored for premium dressing moments.',
+    featured: true,
+    newArrival: false,
+    bestSeller: true,
+    preorder: false,
+    images: ['/placeholders/placeholder-4.svg', '/placeholders/placeholder-1.svg'],
+    color: 'Ivory',
+    sizes: ['S', 'M', 'L']
+  },
+  {
+    id: 'p8',
+    name: 'Closet Glow-Up Session',
+    slug: 'closet-glow-up-session',
+    category: 'styling',
+    price: 600,
+    shortDescription: 'Personal styling guidance for a cleaner wardrobe.',
+    description: 'A styling service for customers who want a more refined wardrobe direction, outfit curation, and shopping support.',
+    featured: false,
+    newArrival: false,
+    bestSeller: false,
+    preorder: true,
+    images: ['/placeholders/placeholder-1.svg'],
+    color: 'Service',
+    sizes: ['1 Session']
+  }
+];
+
+export const siteCopy = {
+  heroEyebrow: "Sierra Leone fashion, edited with intent",
+  heroHeadline: "Luxury pieces for a wardrobe that feels composed.",
+  heroBody:
+    "B’s_ness brings together fashion-forward womenswear, elevated accessories, footwear, and styling services in a smooth premium shopping experience.",
+  primaryCta: "Shop New Arrivals",
+  secondaryCta: "Explore Styling"
+};

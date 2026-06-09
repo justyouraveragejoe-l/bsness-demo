@@ -1,0 +1,9 @@
+{
+  "name": "bs-ness-fashion-store",
+  "private": true,
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "dev": "echo Run backend and frontend in separate terminals",
+    "seed": "npm --prefix backend run db:seed"
+  }
+}
